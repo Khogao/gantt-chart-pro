@@ -1,4 +1,4 @@
-# 📊 Gantt Chart Pro - MS Project Alternative
+﻿# ðŸ“Š Gantt Chart Pro - MS Project Alternative
 
 <div align="center">
 
@@ -9,7 +9,7 @@
 
 **A professional, open-source Gantt Chart application with MS Project-like features**
 
-[Features](#-features) • [Demo](#-demo) • [Installation](#-installation) • [Documentation](#-documentation) • [Roadmap](#-roadmap)
+[Features](#-features) â€¢ [Demo](#-demo) â€¢ [Installation](#-installation) â€¢ [Documentation](#-documentation) â€¢ [Roadmap](#-roadmap)
 
 ![Gantt Chart Screenshot](Screenshot%202025-10-06%20163227.png)
 
@@ -17,79 +17,79 @@
 
 ---
 
-## 🎯 Why This Project?
+## ðŸŽ¯ Why This Project?
 
 Microsoft Project is powerful but expensive ($1,000+ per license). This project provides **70% of MS Project's functionality** for **$0**, perfect for:
 
-✅ Small teams & startups  
-✅ Personal project management  
-✅ Excel users wanting visual timelines  
-✅ Developers learning project management  
-✅ Open-source enthusiasts  
+âœ… Small teams & startups  
+âœ… Personal project management  
+âœ… Excel users wanting visual timelines  
+âœ… Developers learning project management  
+âœ… Open-source enthusiasts  
 
 ---
 
-## ✨ Features
+## âœ¨ Features
 
-### 🏗️ Core MS Project Features
+### ðŸ—ï¸ Core MS Project Features
 
 <table>
 <tr>
 <td width="50%">
 
 **Task Management**
-- ✅ WBS hierarchy (unlimited levels)
-- ✅ Parent/child relationships
-- ✅ Inline editing (Excel-style)
-- ✅ Drag & drop scheduling
-- ✅ Task properties (dates, duration, progress)
-- ✅ Color-coded tasks
-- ✅ Collapse/expand groups
+- âœ… WBS hierarchy (unlimited levels)
+- âœ… Parent/child relationships
+- âœ… Inline editing (Excel-style)
+- âœ… Drag & drop scheduling
+- âœ… Task properties (dates, duration, progress)
+- âœ… Color-coded tasks
+- âœ… Collapse/expand groups
 
 </td>
 <td width="50%">
 
 **Timeline & Scheduling**
-- ✅ Multiple views (Day/Week/Month/Quarter)
-- ✅ Zoom controls (50%-200%)
-- ✅ Visual timeline headers
-- ✅ Auto-calculate end dates
-- ✅ Resize task bars (both ends)
-- ✅ Progress bars on tasks
-- ✅ Smooth drag & drop
+- âœ… Multiple views (Day/Week/Month/Quarter)
+- âœ… Zoom controls (50%-200%)
+- âœ… Visual timeline headers
+- âœ… Auto-calculate end dates
+- âœ… Resize task bars (both ends)
+- âœ… Progress bars on tasks
+- âœ… Smooth drag & drop
 
 </td>
 </tr>
 </table>
 
-### 🚀 Advanced Features (NEW!)
+### ðŸš€ Advanced Features (NEW!)
 
 <table>
 <tr>
 <td width="50%">
 
 **Task Dependencies**
-- ✅ Create finish-to-start links
-- ✅ Visual dependency arrows (SVG)
-- ✅ Dependency count badges
-- ✅ Link mode with special cursor
-- ✅ Remove dependencies
+- âœ… Create finish-to-start links
+- âœ… Visual dependency arrows (SVG)
+- âœ… Dependency count badges
+- âœ… Link mode with special cursor
+- âœ… Remove dependencies
 
 </td>
 <td width="50%">
 
 **Task Hierarchy Tools**
-- ✅ Indent (make subtask)
-- ✅ Outdent (promote task)
-- ✅ Move Up/Down (reorder)
-- ✅ Resizable columns (drag borders)
-- ✅ Start & End date columns
+- âœ… Indent (make subtask)
+- âœ… Outdent (promote task)
+- âœ… Move Up/Down (reorder)
+- âœ… Resizable columns (drag borders)
+- âœ… Start & End date columns
 
 </td>
 </tr>
 </table>
 
-### 💾 Data Management
+### ðŸ’¾ Data Management
 
 - **Excel Export/Import** - Full compatibility with .xlsx/.xls
   - Main sheet with all task details
@@ -99,7 +99,7 @@ Microsoft Project is powerful but expensive ($1,000+ per license). This project 
 - **localStorage** - Auto-save to browser
 - **Manual Save/Load** - Explicit control
 
-### 🎨 Professional UI
+### ðŸŽ¨ Professional UI
 
 - Clean, modern interface with Tailwind CSS
 - Status bar with real-time statistics
@@ -110,7 +110,7 @@ Microsoft Project is powerful but expensive ($1,000+ per license). This project 
 
 ---
 
-## 📸 Demo
+## ðŸ“¸ Demo
 
 ### Timeline View with Dependencies
 ![Timeline](Screenshot%202025-10-06%20163316.png)
@@ -122,13 +122,13 @@ Microsoft Project is powerful but expensive ($1,000+ per license). This project 
 | **Edit** | Double-click any cell to edit inline |
 | **Move Task** | Drag task bar left/right to change start date |
 | **Resize** | Drag left edge (change start) or right edge (change duration) |
-| **Create Link** | Click "Link" button → Click source task → Click target task |
+| **Create Link** | Click "Link" button â†’ Click source task â†’ Click target task |
 | **Hierarchy** | Use Indent/Outdent buttons in Actions column |
-| **Resize Column** | Hover over column border → Drag to resize |
+| **Resize Column** | Hover over column border â†’ Drag to resize |
 
 ---
 
-## 🚀 Installation
+## ðŸš€ Installation
 
 ### Prerequisites
 - Node.js 18+ (or 16+)
@@ -165,24 +165,24 @@ npm run preview
 
 ---
 
-## 📖 Documentation
+## ðŸ“– Documentation
 
 ### Project Structure
 
 ```
 gantt-chart-pro/
-├── src/
-│   ├── components/
-│   │   └── GanttChart.jsx      # Main component (1474 lines)
-│   ├── App.jsx                  # Application wrapper
-│   ├── main.jsx                 # Entry point
-│   └── index.css                # Global styles + Tailwind
-├── public/                      # Static assets
-├── index.html                   # HTML template
-├── package.json                 # Dependencies & scripts
-├── vite.config.js              # Vite configuration
-├── tailwind.config.js          # Tailwind CSS config
-└── README.md                    # This file
+â”œâ”€â”€ src/
+â”‚   â”œâ”€â”€ components/
+â”‚   â”‚   â””â”€â”€ GanttChart.jsx      # Main component (1474 lines)
+â”‚   â”œâ”€â”€ App.jsx                  # Application wrapper
+â”‚   â”œâ”€â”€ main.jsx                 # Entry point
+â”‚   â””â”€â”€ index.css                # Global styles + Tailwind
+â”œâ”€â”€ public/                      # Static assets
+â”œâ”€â”€ index.html                   # HTML template
+â”œâ”€â”€ package.json                 # Dependencies & scripts
+â”œâ”€â”€ vite.config.js              # Vite configuration
+â”œâ”€â”€ tailwind.config.js          # Tailwind CSS config
+â””â”€â”€ README.md                    # This file
 ```
 
 ### Key Technologies
@@ -239,25 +239,25 @@ interface Task {
 
 ---
 
-## 🎯 Usage Examples
+## ðŸŽ¯ Usage Examples
 
 ### Creating a Project Plan
 
 ```javascript
 // 1. Add root task
-Click "Add Task" → Enter "Website Redesign"
+Click "Add Task" â†’ Enter "Website Redesign"
 
 // 2. Add subtasks
 Click "+" next to "Website Redesign"
-→ "Design Phase"
-→ "Development Phase"
-→ "Testing Phase"
+â†’ "Design Phase"
+â†’ "Development Phase"
+â†’ "Testing Phase"
 
 // 3. Add dependencies
 Click "Link" button (orange)
-→ Click "Design Phase"
-→ Click "Development Phase"
-→ Link created! (Development starts after Design)
+â†’ Click "Design Phase"
+â†’ Click "Development Phase"
+â†’ Link created! (Development starts after Design)
 
 // 4. Edit inline
 Double-click any cell to edit:
@@ -267,8 +267,8 @@ Double-click any cell to edit:
 
 // 5. Export to Excel
 Click "Excel" button
-→ Downloads "gantt_chart.xlsx"
-→ Open in Excel/Google Sheets
+â†’ Downloads "gantt_chart.xlsx"
+â†’ Open in Excel/Google Sheets
 ```
 
 ### Keyboard Shortcuts
@@ -281,9 +281,9 @@ Click "Excel" button
 
 ---
 
-## 🗺️ Roadmap
+## ðŸ—ºï¸ Roadmap
 
-### ✅ Completed (v1.0)
+### âœ… Completed (v1.0)
 - [x] Basic task management
 - [x] Drag & drop scheduling
 - [x] Excel export/import
@@ -292,21 +292,21 @@ Click "Excel" button
 - [x] Resizable columns
 - [x] Visual dependency arrows
 
-### 🔄 In Progress (v1.1)
+### ðŸ”„ In Progress (v1.1)
 - [ ] Critical path calculation
 - [ ] Task filtering & search
 - [ ] Undo/redo functionality
 - [ ] Context menus (right-click)
 - [ ] TypeScript migration
 
-### 🎯 Planned (v1.2)
+### ðŸŽ¯ Planned (v1.2)
 - [ ] Resource management
 - [ ] Baseline comparison
 - [ ] Milestone markers
 - [ ] Custom fields
 - [ ] Dark mode
 
-### 🚀 Future (v2.0)
+### ðŸš€ Future (v2.0)
 - [ ] Multiple projects
 - [ ] Calendar view
 - [ ] Real-time collaboration (WebSocket)
@@ -316,7 +316,7 @@ Click "Excel" button
 
 ---
 
-## 🤝 Contributing
+## ðŸ¤ Contributing
 
 Contributions are welcome! Please follow these guidelines:
 
@@ -338,19 +338,19 @@ Contributions are welcome! Please follow these guidelines:
 
 ### Areas Needing Help
 
-🆘 **High Priority**:
+ðŸ†˜ **High Priority**:
 - Add unit tests (Vitest)
 - Implement critical path algorithm
 - Add TypeScript types
 - Improve performance for large projects (1000+ tasks)
 
-🔧 **Medium Priority**:
+ðŸ”§ **Medium Priority**:
 - Add E2E tests (Playwright)
 - Create component library with Storybook
 - Implement resource management
 - Add more export formats (PDF, PNG)
 
-📚 **Documentation**:
+ðŸ“š **Documentation**:
 - Create user guide with screenshots
 - Add API documentation
 - Write contributing guide
@@ -358,7 +358,7 @@ Contributions are welcome! Please follow these guidelines:
 
 ---
 
-## 🐛 Known Issues
+## ðŸ› Known Issues
 
 ### High Priority
 1. **Performance**: Slow with 1000+ tasks (needs virtualization)
@@ -374,54 +374,54 @@ Contributions are welcome! Please follow these guidelines:
 7. **Dark Mode**: Not implemented yet
 8. **Mobile**: Not optimized for mobile devices
 
-👉 **Report bugs**: [GitHub Issues](https://github.com/yourusername/gantt-chart-pro/issues)
+ðŸ‘‰ **Report bugs**: [GitHub Issues](https://github.com/yourusername/gantt-chart-pro/issues)
 
 ---
 
-## 📊 Comparison with Alternatives
+## ðŸ“Š Comparison with Alternatives
 
 | Feature | This App | MS Project | Frappe Gantt | DHTMLX Gantt |
 |---------|----------|------------|--------------|--------------|
 | **Price** | Free | $1,000+/yr | Free | $299-$1,699 |
-| **Open Source** | ✅ | ❌ | ✅ | ❌ |
-| **Dependencies** | ✅ | ❌ | ❌ | ✅ |
-| **Critical Path** | ❌ (planned) | ✅ | ❌ | ✅ |
-| **Excel Export** | ✅ | ✅ | ❌ | ✅ |
-| **Drag & Drop** | ✅ | ✅ | ✅ | ✅ |
-| **Resources** | ❌ (planned) | ✅ | ❌ | ✅ |
-| **Real-time Collab** | ❌ (planned) | ✅ (365) | ❌ | ✅ (Pro) |
+| **Open Source** | âœ… | âŒ | âœ… | âŒ |
+| **Dependencies** | âœ… | âŒ | âŒ | âœ… |
+| **Critical Path** | âŒ (planned) | âœ… | âŒ | âœ… |
+| **Excel Export** | âœ… | âœ… | âŒ | âœ… |
+| **Drag & Drop** | âœ… | âœ… | âœ… | âœ… |
+| **Resources** | âŒ (planned) | âœ… | âŒ | âœ… |
+| **Real-time Collab** | âŒ (planned) | âœ… (365) | âŒ | âœ… (Pro) |
 | **Learning Curve** | Low | High | Low | Medium |
 
 **Verdict**: Best free option for small teams needing dependencies & Excel export.
 
 ---
 
-## 🌟 Similar Projects on GitHub
+## ðŸŒŸ Similar Projects on GitHub
 
 Looking for alternatives or inspiration? Check these out:
 
-### 1. **frappe-gantt** ⭐ 4.5k
+### 1. **frappe-gantt** â­ 4.5k
 - **GitHub**: https://github.com/frappe/gantt
 - **Features**: Simple, clean, minimal dependencies
 - **Pros**: Lightweight (50KB), beautiful UI
 - **Cons**: No Excel export, limited features
 - **Best for**: Embedding in other apps
 
-### 2. **gantt-schedule-timeline-calendar** ⭐ 3k
+### 2. **gantt-schedule-timeline-calendar** â­ 3k
 - **GitHub**: https://github.com/neuronetio/gantt-schedule-timeline-calendar
 - **Features**: Comprehensive, highly customizable
 - **Pros**: Resource management, multiple views
 - **Cons**: Complex API, larger bundle
 - **Best for**: Enterprise applications
 
-### 3. **react-gantt-timeline** ⭐ 400
+### 3. **react-gantt-timeline** â­ 400
 - **GitHub**: https://github.com/guiqui/react-gantt-timeline
 - **Features**: React component, drag & drop
 - **Pros**: React-native, hooks-based
 - **Cons**: Less maintained, fewer features
 - **Best for**: React projects needing basic Gantt
 
-### 4. **gantt-elastic** ⭐ 800
+### 4. **gantt-elastic** â­ 800
 - **GitHub**: https://github.com/neuronetio/gantt-elastic
 - **Features**: Vue.js, flexible, responsive
 - **Pros**: Modern Vue 3, TypeScript
@@ -435,11 +435,11 @@ Looking for alternatives or inspiration? Check these out:
 - **Cons**: $299-$1,699 license, closed source
 - **Best for**: Enterprise with budget
 
-👉 **Recommendation**: Fork **frappe-gantt** for simplicity or **gantt-schedule-timeline-calendar** for features.
+ðŸ‘‰ **Recommendation**: Fork **frappe-gantt** for simplicity or **gantt-schedule-timeline-calendar** for features.
 
 ---
 
-## 📜 License
+## ðŸ“œ License
 
 This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
 
@@ -461,7 +461,7 @@ copies or substantial portions of the Software.
 
 ---
 
-## 🙏 Acknowledgments
+## ðŸ™ Acknowledgments
 
 - **Microsoft Project** - Inspiration for features and UX
 - **React Team** - Amazing framework
@@ -472,7 +472,7 @@ copies or substantial portions of the Software.
 
 ---
 
-## 📞 Support
+## ðŸ“ž Support
 
 - **Documentation**: [CODEBASE_ANALYSIS.md](CODEBASE_ANALYSIS.md)
 - **Issues**: [GitHub Issues](https://github.com/yourusername/gantt-chart-pro/issues)
@@ -481,7 +481,7 @@ copies or substantial portions of the Software.
 
 ---
 
-## 🎓 Learning Resources
+## ðŸŽ“ Learning Resources
 
 Want to understand how this works or build your own?
 
@@ -504,7 +504,7 @@ Want to understand how this works or build your own?
 
 ---
 
-## 📈 Project Stats
+## ðŸ“ˆ Project Stats
 
 - **Lines of Code**: ~1,500
 - **Bundle Size**: ~1.5 MB (uncompressed)
@@ -516,10 +516,42 @@ Want to understand how this works or build your own?
 
 <div align="center">
 
-### ⭐ Star this repo if you find it useful!
+### â­ Star this repo if you find it useful!
 
-**Made with ❤️ by developers, for developers**
+**Made with â¤ï¸ by developers, for developers**
 
-[⬆ Back to Top](#-gantt-chart-pro---ms-project-alternative)
+[â¬† Back to Top](#-gantt-chart-pro---ms-project-alternative)
 
 </div>
+
+
+---
+
+## Multi-Machine Sync Setup
+
+This repository is part of the **Khogao Coding Workspace** synchronized across 3 machines (Windows, macOS, Linux Mint).
+
+### Quick Sync Instructions
+
+#### Windows (PowerShell)
+```powershell
+cd D:\Work\Coding
+git clone https://github.com/Khogao/Gantt chart.git
+code Gantt chart
+```
+
+#### macOS / Linux
+```bash
+cd ~/Work/Coding
+git clone https://github.com/Khogao/Gantt chart.git
+code Gantt chart
+```
+
+### Daily Workflow
+1. Morning: Pull latest changes
+2. Work: Edit, commit, push
+3. Evening: Verify all pushed
+
+See [CLOUD_WORKSPACE_SETUP.md](../workspace-config/CLOUD_WORKSPACE_SETUP.md) and [SUPREME_YOLO_GUIDELINES.md](../workspace-config/.vscode/SUPREME_YOLO_GUIDELINES.md) for details.
+
+---
