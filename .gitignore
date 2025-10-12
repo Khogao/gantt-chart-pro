@@ -22,3 +22,26 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+
+# Office/PDF files (added by cleanup script)
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.dwg
+*.dxf
+
+# Virtual environments
+callscript_env_new/
+*_env/
+venv/
+env/
+
+# Large document folders
+Documents Library/
+Documents/
+test-documents/
